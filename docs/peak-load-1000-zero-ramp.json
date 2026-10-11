@@ -1,0 +1,42 @@
+{
+  "timestamp" : "2026-10-10T05:56:04.777877300Z",
+  "population" : 1000,
+  "os" : "Windows 11",
+  "java" : "21.0.12.1",
+  "processors" : 20,
+  "maxHeapBytes" : 4242538496,
+  "bcryptCost" : 12,
+  "database" : "campus_test",
+  "mysql" : "8.4.11",
+  "poolSize" : 24,
+  "notes" : "Loopback, one JVM server plus HTTP load generator, isolated synthetic database; latency includes explicit 503 retries/backoff; not 1000 requests/second or a production SLA.",
+  "scenarios" : [ {
+    "scenario" : "csrf-setup",
+    "users" : 1000,
+    "elapsedMs" : 686,
+    "completedPerSecond" : 1457.73,
+    "p50Ms" : 6,
+    "p95Ms" : 19,
+    "p99Ms" : 460,
+    "attempts" : 1000,
+    "busy503" : 0,
+    "limited429" : 0,
+    "firstAttemptSuccess" : 1000,
+    "failures" : 0,
+    "errors" : [ ]
+  }, {
+    "scenario" : "login-peak",
+    "users" : 1000,
+    "elapsedMs" : 64761,
+    "completedPerSecond" : 12.62,
+    "p50Ms" : 23289,
+    "p95Ms" : 50762,
+    "p99Ms" : 59181,
+    "attempts" : 4624,
+    "busy503" : 3624,
+    "limited429" : 0,
+    "firstAttemptSuccess" : 8,
+    "failures" : 183,
+    "errors" : [ "ConnectException:ClosedChannelException" ]
+  } ]
+}

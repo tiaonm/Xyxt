@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3307/campus_test?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true&characterEncoding=UTF-8&allowPublicKeyRetrieval=true&sslMode=DISABLED
+    username: campus_test
+    password: ${CAMPUS_TEST_DB_PASSWORD}
+campus:
+  bootstrap:
+    username: test_bootstrap
+    password: CampusSetup2026!
+  demo:
+    enabled: false

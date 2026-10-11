@@ -1,0 +1,16 @@
+{
+  "bytes": 715125462,
+  "executedAt": "2026-10-10T10:35:28.6830947Z",
+  "files": 796,
+  "targets": 81,
+  "kept": [
+    "live campus database",
+    "formal backups",
+    "release ZIPs",
+    "application source and tests",
+    "compact verification reports",
+    "live service logs",
+    "Codex crash diagnostic"
+  ],
+  "junctionsRemovedWithoutFollowing": 4
+}

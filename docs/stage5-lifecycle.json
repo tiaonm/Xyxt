@@ -1,0 +1,14 @@
+{
+  "executedAt": "2026-10-10T09:39:55.0624961Z",
+  "checks": 8,
+  "passed": [
+    "backend unavailable returns JSON 503 and Retry-After",
+    "restore refuses populated database without overwriting",
+    "damaged backup rejected before import",
+    "rejected restores preserve all table contents",
+    "full MySQL/backend/gateway restart preserves 29 tables and reuses migrations",
+    "port conflict detected without terminating process",
+    "stale PID start time refused",
+    "original development service remains healthy"
+  ]
+}

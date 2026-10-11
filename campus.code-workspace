@@ -1,0 +1,20 @@
+{
+  "folders": [{"name": "校园信息管理系统源码", "path": "."}],
+  "extensions": {"recommendations": ["vscjava.vscode-java-pack", "Vue.volar", "ms-vscode.powershell"]},
+  "settings": {
+    "files.encoding": "utf8",
+    "files.exclude": {"**/.tools": true},
+    "search.exclude": {"**/.tools": true, "**/.runtime": true, "**/target": true, "**/node_modules": true},
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.import.maven.offline.enabled": true,
+    "java.maven.downloadSources": false
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {"label": "校园：首次准备源码环境", "type": "process", "command": "pwsh", "args": ["-NoProfile", "-File", "${workspaceFolder}/scripts/Start-Source.ps1", "-Mode", "Prepare"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+      {"label": "校园：启动源码后端", "type": "process", "command": "pwsh", "args": ["-NoProfile", "-File", "${workspaceFolder}/scripts/Start-Source.ps1", "-Mode", "Backend"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+      {"label": "校园：启动源码前端", "type": "process", "command": "pwsh", "args": ["-NoProfile", "-File", "${workspaceFolder}/scripts/Start-Source.ps1", "-Mode", "Frontend"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []}
+    ]
+  }
+}

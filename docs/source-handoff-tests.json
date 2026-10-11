@@ -1,0 +1,33 @@
+{
+  "executedAt": "2026-10-10T11:13:01.6033515Z",
+  "passed": [
+    "source backend health",
+    "Vite proxy reaches configured source backend",
+    "source SPA route served",
+    "ADMIN seeded login and first-password requirement",
+    "ADMIN cannot bypass first password change",
+    "ADMIN password change through source proxy",
+    "ADMIN business data accessible after new login",
+    "TEACHER seeded login and first-password requirement",
+    "TEACHER cannot bypass first password change",
+    "TEACHER password change through source proxy",
+    "TEACHER business data accessible after new login",
+    "STUDENT seeded login and first-password requirement",
+    "STUDENT cannot bypass first password change",
+    "STUDENT password change through source proxy",
+    "STUDENT business data accessible after new login",
+    "original application still healthy",
+    "original frontend still healthy"
+  ],
+  "browserInteractionTested": false,
+  "prepare": {
+    "allTableContentMatches": true,
+    "preparePassed": true,
+    "users": 20,
+    "runtimeArchivesReused": true,
+    "tables": 29,
+    "mavenCacheReused": true
+  },
+  "checks": 17,
+  "otherPhysicalComputerTested": false
+}

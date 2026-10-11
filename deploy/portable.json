@@ -1,0 +1,8 @@
+{
+  "databasePort": 13307,
+  "backendPort": 18080,
+  "webPort": 4180,
+  "webHost": "127.0.0.1",
+  "https": false,
+  "administrator": "Guangliyuan"
+}

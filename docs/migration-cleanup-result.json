@@ -1,0 +1,20 @@
+{
+  "bytes": 543750396,
+  "executedAt": "2026-10-10T10:46:19.1120054Z",
+  "preservedSnapshot": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\backups\\migration-seed-20261010-184616",
+  "linksRemovedWithoutFollowing": 4,
+  "preservedRelease": "campus-0.1.0-windows-x64-offline-with-data-20261010-184405-d639db.zip",
+  "files": 625,
+  "removedPaths": [
+    "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-7C8424F347C7-data",
+    "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-7C8424F347C7",
+    "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\migration-build-20261010-183036-4ca46c",
+    "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-F91BDD975B2C-data",
+    "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-F91BDD975B2C",
+    "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\含数据包验收",
+    "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\release-20261010-184405-d639db",
+    "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\release-20261010-183514-e94517",
+    "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\releases\\campus-0.1.0-windows-x64-online-with-data-20261010-183514-e94517.zip",
+    "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\releases\\campus-0.1.0-windows-x64-online-with-data-20261010-183514-e94517.zip.sha256"
+  ]
+}

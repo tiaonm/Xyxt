@@ -1,0 +1,57 @@
+{
+  "executedAt": "2026-10-10T11:23:50.9387687Z",
+  "removedFiles": 10,
+  "removedBytes": 1197660681.0,
+  "removed": [
+    {
+      "name": "campus-0.1.0-windows-x64-offline-20261010-174336-198ec8.zip",
+      "bytes": 536956501
+    },
+    {
+      "name": "campus-0.1.0-windows-x64-offline-20261010-174336-198ec8.zip.sha256",
+      "bytes": 127
+    },
+    {
+      "name": "campus-0.1.0-windows-x64-offline-with-data-20261010-184405-d639db.zip",
+      "bytes": 536980891
+    },
+    {
+      "name": "campus-0.1.0-windows-x64-offline-with-data-20261010-184405-d639db.zip.sha256",
+      "bytes": 137
+    },
+    {
+      "name": "campus-0.1.0-windows-x64-online-20261010-142853-9d2081.zip",
+      "bytes": 32199618
+    },
+    {
+      "name": "campus-0.1.0-windows-x64-online-20261010-142853-9d2081.zip.sha256",
+      "bytes": 126
+    },
+    {
+      "name": "campus-0.1.0-windows-x64-online-20261010-174335-bd988f.zip",
+      "bytes": 32210972
+    },
+    {
+      "name": "campus-0.1.0-windows-x64-online-20261010-174335-bd988f.zip.sha256",
+      "bytes": 126
+    },
+    {
+      "name": "campus-backend-0.1.0-20261009-215649-38258e.zip",
+      "bytes": 29621570
+    },
+    {
+      "name": "campus-backend-0.1.0-20261009-223835-d3e67c.zip",
+      "bytes": 29690613
+    }
+  ],
+  "kept": [
+    "换电脑操作指南.md",
+    "campus-complete-delivery-20261010-191712.zip",
+    "campus-complete-delivery-20261010-191712.zip.sha256",
+    "campus-source-20261010-191712.zip",
+    "campus-source-20261010-191712.zip.sha256"
+  ],
+  "finalDeliverySha256": "0C8C09ED5ADD23EFF2438035FAAB3A4BBCF14570AC8782BF78983B46375C14DA",
+  "embeddedInstallerVerified": true,
+  "sourceDatabaseAndBackupsUntouched": true
+}

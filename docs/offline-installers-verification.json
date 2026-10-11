@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "bundlePath": "prerequisites/PowerShell-7.6.6-win-x64.msi",
+      "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.6/PowerShell-7.6.6-win-x64.msi",
+      "officialHashVerified": true,
+      "name": "PowerShell-7.6.6-win-x64.msi",
+      "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "bytes": 117477376,
+      "signature": "Valid",
+      "sha256": "958838FF55091E1C8705D89EFED0CC7E8245A3A6EF6C0CCFAE20015227108AD8"
+    },
+    {
+      "bundlePath": "prerequisites/node-v24.21.0-x64.msi",
+      "url": "https://nodejs.org/dist/v24.21.0/node-v24.21.0-x64.msi",
+      "officialHashVerified": true,
+      "name": "node-v24.21.0-x64.msi",
+      "signer": "CN=OpenJS Foundation, O=OpenJS Foundation, L=San Francisco, S=California, C=US",
+      "bytes": 33230848,
+      "signature": "Valid",
+      "sha256": "BB0EAEE134F9357F22AEA915EE793343E627AEFC1E66488164BAC6915BCE2CAC"
+    },
+    {
+      "bundlePath": "prerequisites/VSCodeUserSetup-x64-1.141.0.exe",
+      "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/2a59476c9bfcb90b3ddc372c36762471b7dfad1c/VSCodeUserSetup-x64-1.141.0.exe",
+      "officialHashVerified": true,
+      "name": "VSCodeUserSetup-x64-1.141.0.exe",
+      "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "bytes": 251828312,
+      "signature": "Valid",
+      "sha256": "E377A8E2E081A4B59DFD19514ABDF4F35AA95AA697E217AD819A0FCCFF11C602"
+    },
+    {
+      "bundlePath": "prerequisites/VC_redist.x64.exe",
+      "url": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "officialHashVerified": false,
+      "name": "VC_redist.x64.exe",
+      "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "bytes": 18731856,
+      "signature": "Valid",
+      "sha256": "843068991DAAA1F73AD9F6239BCE4D0F6A07A51F18C37EA2A867E9BECA71295C"
+    }
+  ],
+  "downloadedAt": "2026-10-10T13:42:29.2676836Z"
+}

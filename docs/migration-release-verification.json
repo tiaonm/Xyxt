@@ -1,0 +1,13 @@
+{
+  "archives": [
+    {
+      "archive": "campus-0.1.0-windows-x64-offline-with-data-20261010-184405-d639db.zip",
+      "bytes": 536980891,
+      "databaseDataIncluded": true,
+      "runtimeArchivesIncluded": true,
+      "sha256": "5939494AB23A2A271ABC339832D1F3415493BCECEB0162F5134967E257058C2A",
+      "verifiedFiles": 67
+    }
+  ],
+  "executedAt": "2026-10-10T10:45:59.0487612Z"
+}

@@ -1,0 +1,15 @@
+{
+  "backendPackagePassed": true,
+  "invalidHttpProxyForFallback": true,
+  "freshSourceToolsDirectory": true,
+  "executedAt": "2026-10-10T13:48:01.206081Z",
+  "databaseStarted": false,
+  "runtimeArchivesExtracted": true,
+  "npmMode": "ci --offline --no-audit --no-fund",
+  "node": "24.21.0",
+  "mavenMode": "-o",
+  "frontendTypecheckAndBuildPassed": true,
+  "ideOfflineSettingsVerified": true,
+  "missingCacheRefused": true,
+  "changedDependencyFileRefused": true
+}

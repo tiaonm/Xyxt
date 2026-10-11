@@ -1,0 +1,66 @@
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: ${SERVER_PORT:8080}
+  tomcat:
+    threads:
+      max: ${HTTP_THREADS:160}
+      min-spare: 10
+    max-connections: ${HTTP_CONNECTIONS:2000}
+    accept-count: ${HTTP_ACCEPT_QUEUE:2000}
+    connection-timeout: 5s
+    keep-alive-timeout: 60s
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        http-only: true
+        secure: ${COOKIE_SECURE:false}
+        same-site: lax
+      tracking-modes: cookie
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  application:
+    name: campus-server
+  datasource:
+    url: ${DB_URL:jdbc:mysql://127.0.0.1:3307/campus?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true&characterEncoding=UTF-8}
+    username: ${DB_USER:campus_app}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:24}
+      minimum-idle: 4
+      connection-timeout: 2000
+      connection-init-sql: SET SESSION innodb_lock_wait_timeout=3
+  jdbc:
+    template:
+      query-timeout: 10s
+  flyway:
+    enabled: true
+    clean-disabled: true
+  jackson:
+    time-zone: UTC
+    deserialization:
+      fail-on-unknown-properties: true
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+    arg-name-based-constructor-auto-mapping: true
+    default-statement-timeout: 10
+campus:
+  capacity:
+    authentication: ${AUTH_CONCURRENCY:4}
+    reads: ${READ_CONCURRENCY:48}
+    writes: ${WRITE_CONCURRENCY:12}
+    login-source-limit: ${LOGIN_SOURCE_LIMIT:5000}
+    grade-cache-entries: ${GRADE_CACHE_ENTRIES:5000}
+    grade-cache-seconds: ${GRADE_CACHE_SECONDS:15}
+  bootstrap:
+    username: ${BOOTSTRAP_USERNAME:admin}
+    password: ${BOOTSTRAP_PASSWORD:}
+  demo:
+    enabled: ${DEMO_ENABLED:false}
+    password: ${DEMO_PASSWORD:}
+logging:
+  level:
+    cn.campus: INFO

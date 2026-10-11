@@ -1,0 +1,42 @@
+{
+  "timestamp" : "2026-10-10T05:53:08.350216800Z",
+  "population" : 1000,
+  "os" : "Windows 11",
+  "java" : "21.0.12.1",
+  "processors" : 20,
+  "maxHeapBytes" : 4242538496,
+  "bcryptCost" : 12,
+  "database" : "campus_test",
+  "mysql" : "8.4.11",
+  "poolSize" : 24,
+  "notes" : "Loopback, one JVM server plus HTTP load generator, isolated synthetic database; latency includes explicit 503 retries/backoff; not 1000 requests/second or a production SLA.",
+  "scenarios" : [ {
+    "scenario" : "csrf-setup",
+    "users" : 1000,
+    "elapsedMs" : 664,
+    "completedPerSecond" : 1506.02,
+    "p50Ms" : 6,
+    "p95Ms" : 17,
+    "p99Ms" : 440,
+    "attempts" : 1000,
+    "busy503" : 0,
+    "limited429" : 0,
+    "firstAttemptSuccess" : 1000,
+    "failures" : 0,
+    "errors" : [ ]
+  }, {
+    "scenario" : "login-peak",
+    "users" : 1000,
+    "elapsedMs" : 71789,
+    "completedPerSecond" : 13.93,
+    "p50Ms" : 29029,
+    "p95Ms" : 56666,
+    "p99Ms" : 64175,
+    "attempts" : 5387,
+    "busy503" : 4387,
+    "limited429" : 0,
+    "firstAttemptSuccess" : 8,
+    "failures" : 71,
+    "errors" : [ "ConnectException" ]
+  } ]
+}

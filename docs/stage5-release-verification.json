@@ -1,0 +1,19 @@
+{
+  "executedAt": "2026-10-10T09:44:34.1128578Z",
+  "archives": [
+    {
+      "sha256": "B3B62A7C8C280306A95056765B8AEDE8F9C6A1FD956FB0690A5B5B877D1C0245",
+      "verifiedFiles": 55,
+      "archive": "campus-0.1.0-windows-x64-online-20261010-174335-bd988f.zip",
+      "runtimeArchivesIncluded": false,
+      "bytes": 32210972
+    },
+    {
+      "sha256": "A721765F32F8E1F99F6DC0C8BC8201F11ACAF274DE104922BA1937ACB6EF6EE1",
+      "verifiedFiles": 58,
+      "archive": "campus-0.1.0-windows-x64-offline-20261010-174336-198ec8.zip",
+      "runtimeArchivesIncluded": true,
+      "bytes": 536956501
+    }
+  ]
+}

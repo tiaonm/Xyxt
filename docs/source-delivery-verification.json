@@ -1,0 +1,14 @@
+{
+  "executedAt": "2026-10-10T13:52:39.9560498Z",
+  "source": "campus-source-20261010-215117.zip",
+  "sourceFiles": 198,
+  "sourceSha256": "F0A3F515033D01B7357ECFD05012D92469D89F8A45903D3ABA65FB2681262F30",
+  "sourceFilesVerified": true,
+  "combinedFiles": 211,
+  "installerSha256": "5939494AB23A2A271ABC339832D1F3415493BCECEB0162F5134967E257058C2A",
+  "offlineComponents": 7,
+  "delivery": "campus-complete-delivery-20261010-215117.zip",
+  "deliverySha256": "83A23FFAE659F89DFCC4D1742AE664759FD0F17024D9D0E1BFD8CE32688247BB",
+  "allCombinedHashesVerified": true,
+  "privateCredentialScanPassed": true
+}

@@ -1,0 +1,42 @@
+{
+    admin off
+    persist_config off
+}
+__SITE__ {
+    root * "__FRONTEND__"
+    encode zstd gzip
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy same-origin
+        -Server
+    }
+    @api path /api /api/*
+    handle @api {
+        header Cache-Control "no-store"
+        reverse_proxy 127.0.0.1:__BACKEND_PORT__ {
+            transport http {
+                dial_timeout 3s
+                response_header_timeout 30s
+            }
+        }
+    }
+    handle /assets/* {
+        header Cache-Control "public, max-age=31536000, immutable"
+        file_server
+    }
+    handle {
+        header Cache-Control "no-cache"
+        try_files {path} /index.html
+        file_server
+    }
+    handle_errors {
+        @unavailable expression {err.status_code} in [502, 503, 504]
+        handle @unavailable {
+            header Content-Type application/json
+            header Cache-Control no-store
+            header Retry-After 3
+            respond `{"code":"SERVER_BUSY","message":"服务暂不可用，请稍后重试","fieldErrors":{}}` 503
+        }
+    }
+}

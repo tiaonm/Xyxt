@@ -1,0 +1,12 @@
+{
+  "publishedAt": "2026-10-10T13:53:38.1472686Z",
+  "source": "campus-source-20261010-215117.zip",
+  "removedSupersededFiles": [
+    "campus-complete-delivery-20261010-191712.zip",
+    "campus-complete-delivery-20261010-191712.zip.sha256",
+    "campus-source-20261010-191712.zip",
+    "campus-source-20261010-191712.zip.sha256"
+  ],
+  "copiedHashesVerified": true,
+  "delivery": "campus-complete-delivery-20261010-215117.zip"
+}

@@ -1,0 +1,407 @@
+[
+  {
+    "kind": "isolated-physical-database",
+    "path": "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-A1FC1ABBAD3C-data",
+    "boundary": "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-A1FC1ABBAD3C-data"
+  },
+  {
+    "kind": "junction-only",
+    "path": "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-A1FC1ABBAD3C",
+    "boundary": "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-A1FC1ABBAD3C"
+  },
+  {
+    "kind": "completed-test-instance",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\交付验收 空库",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\交付验收 空库"
+  },
+  {
+    "kind": "isolated-physical-database",
+    "path": "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-5927E717E3B8-data",
+    "boundary": "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-5927E717E3B8-data"
+  },
+  {
+    "kind": "junction-only",
+    "path": "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-5927E717E3B8",
+    "boundary": "C:\\Users\\hegua\\AppData\\Local\\CampusRuntime\\release-5927E717E3B8"
+  },
+  {
+    "kind": "completed-test-instance",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\交付验收 恢复",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\交付验收 恢复"
+  },
+  {
+    "kind": "completed-test-directory",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\换机验证 portable 64edb1",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\换机验证 portable 64edb1"
+  },
+  {
+    "kind": "completed-test-directory",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\leave-ui",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\leave-ui"
+  },
+  {
+    "kind": "completed-test-directory",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\acl-check",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\acl-check"
+  },
+  {
+    "kind": "completed-test-directory",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\package-20261009-215649-38258e",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\package-20261009-215649-38258e"
+  },
+  {
+    "kind": "completed-test-directory",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\package-20261009-223835-d3e67c",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\package-20261009-223835-d3e67c"
+  },
+  {
+    "kind": "completed-test-directory",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\release-20261010-142853-9d2081",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\release-20261010-142853-9d2081"
+  },
+  {
+    "kind": "completed-test-directory",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\release-20261010-174335-bd988f",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\release-20261010-174335-bd988f"
+  },
+  {
+    "kind": "completed-test-directory",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\release-20261010-174336-198ec8",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\release-20261010-174336-198ec8"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\all-tests.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\all-tests.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\auth-security-frontend-build.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\auth-security-frontend-build.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\auth-security-package.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\auth-security-package.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\auth-security-smoke.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\auth-security-smoke.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\auth-security-tests.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\auth-security-tests.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\build-test.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\build-test.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\campus-theme-build.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\campus-theme-build.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-final-verify.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-final-verify.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-frontend-final.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-frontend-final.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-frontend.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-frontend.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-targeted.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-targeted.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-verify.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\concurrency-verify.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\dashboard-details-build.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\dashboard-details-build.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\leave-frontend-final.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\leave-frontend-final.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\leave-tests.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\leave-tests.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\leave-verify.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\leave-verify.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-100.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-100.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000-initial.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000-initial.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000-zero-ramp.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000-zero-ramp.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\restart-test.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\restart-test.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\role-term-frontend.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\role-term-frontend.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage3-build.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage3-build.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage3-test.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage3-test.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage4-backend-tests.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage4-backend-tests.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage4-frontend-build.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage4-frontend-build.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage5-backend-tests.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\stage5-backend-tests.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\teacher-cards-frontend.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\teacher-cards-frontend.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\teacher-cards-tests.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\teacher-cards-tests.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\teacher-cards-verify.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\teacher-cards-verify.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\term-details-build.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\term-details-build.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\transport-os-queue-probe.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\transport-os-queue-probe.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\transport-probe.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\transport-probe.log"
+  },
+  {
+    "kind": "completed-test-log",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\transport-socket-probe.log",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\transport-socket-probe.log"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\admin-grades.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\admin-grades.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\admin-offerings.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\admin-offerings.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-admin-workspace.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-admin-workspace.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-login.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-login.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-mobile-workspace.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-mobile-workspace.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-student-workspace.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-student-workspace.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-teacher-analysis.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\campus-teacher-analysis.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\dashboard-metric-links.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\dashboard-metric-links.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\first-login-password.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\first-login-password.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\leave-admin-verified.png",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\leave-admin-verified.png"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\login-security-lock.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\login-security-lock.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\mobile-recommendations.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\mobile-recommendations.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\recommendation-explanation.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\recommendation-explanation.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\student-insights.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\student-insights.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\student-overview.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\student-overview.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\student-timetable.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\student-timetable.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\teacher-analysis.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\teacher-analysis.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\term-card-link.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\term-card-link.jpg"
+  },
+  {
+    "kind": "test-screenshot",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\term-details.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\docs\\screenshots\\term-details.jpg"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\admin-login-confirmation.jpg",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\admin-login-confirmation.jpg"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-100.json",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-100.json"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000.json",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000.json"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000-initial.json",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000-initial.json"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000-zero-ramp.json",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\peak-load-1000-zero-ramp.json"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\capacity-config-check.env",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\capacity-config-check.env"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\portable-check.env",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\portable-check.env"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\ReleaseTestUsers.java",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\ReleaseTestUsers.java"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\Repair-LeaveTestMigration.ps1",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\Repair-LeaveTestMigration.ps1"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\SeedLeaveUi.java",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\SeedLeaveUi.java"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\Start-LeaveUi.ps1",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\Start-LeaveUi.ps1"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\Update-RequestedAccounts.ps1",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\Update-RequestedAccounts.ps1"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\UpdateRequestedAccounts.java",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\UpdateRequestedAccounts.java"
+  },
+  {
+    "kind": "temporary-test-artifact",
+    "path": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\Verify-RequestedAccounts.ps1",
+    "boundary": "C:\\Users\\hegua\\Documents\\ChatGPT\\冯开茂\\.runtime\\Verify-RequestedAccounts.ps1"
+  }
+]
